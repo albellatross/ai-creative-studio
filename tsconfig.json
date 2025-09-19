@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+  "strict": true,
+  "noUnusedLocals": false,
+  "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+
+    /* Path mapping */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": [
+    "src/**/*-backup*.ts",
+    "src/**/*-backup*.tsx",
+    "src/**/*-old*.ts",
+    "src/**/*-old*.tsx",
+    "src/**/*-new*.ts",
+    "src/**/*-new*.tsx",
+    "src/**/*-english*.ts",
+    "src/**/*-english*.tsx",
+    "src/app/**/*.ts",
+    "src/app/**/*.tsx"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
